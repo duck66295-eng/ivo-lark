@@ -1,0 +1,4 @@
+studio/renders/
+studio/screens/
+__pycache__/
+.playwright-mcp/

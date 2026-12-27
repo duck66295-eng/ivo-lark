@@ -1,0 +1,57 @@
+<!DOCTYPE html><meta charset="utf-8"><title>Client artwork</title>
+<style>
+@font-face{font-family:mona;src:url(mona.woff2);font-weight:200 900;font-stretch:75% 125%}
+@font-face{font-family:any;src:url(anybody.woff2);font-weight:100 900;font-stretch:50% 150%}
+@font-face{font-family:over;src:url(overpass.woff2);font-weight:100 900}
+*{box-sizing:border-box;margin:0}body{background:#444;display:grid;gap:40px;justify-items:start}
+.a{position:relative;overflow:hidden}
+.tern{--red:#ff3a20;font-family:mona;background:var(--red);color:#fff}
+.tern .w{font-weight:850;font-stretch:125%;letter-spacing:-.04em}
+#tern-poster{width:1200px;height:1800px;padding:80px}
+#tern-poster h1{font:800 172px/.9 mona;font-stretch:88%;letter-spacing:-.045em}
+#tern-poster svg{position:absolute;left:-150px;bottom:290px;width:1500px}
+#tern-poster .foot{position:absolute;left:80px;right:80px;bottom:80px;display:flex;justify-content:space-between;align-items:end;font-size:40px;line-height:1.25;font-weight:550}
+#tern-poster .w{font-size:120px;line-height:.8}
+#tern-sign{width:1400px;height:1400px;display:grid;place-items:center;align-content:center;gap:70px}
+#tern-sign svg{width:1060px}#tern-sign .w{font-size:230px;line-height:.8}
+.ticket{width:1500px;height:640px;display:grid;grid-template-columns:1fr 1fr}
+.leg{padding:52px 56px;display:flex;flex-direction:column;justify-content:space-between}
+.leg h2{font:800 104px/.88 mona;font-stretch:95%;letter-spacing:-.045em}
+.leg p{font-size:34px;line-height:1.25;font-weight:560}
+.leg svg{width:150px}.leg div{display:flex;justify-content:space-between;align-items:end}
+.leg.back{transform:rotate(180deg)}
+#ticket-red .leg.back{background:#fff;color:#ff3a20}
+#ticket-white{background:#fff;color:#ff3a20}#ticket-white .leg.back{background:#ff3a20;color:#fff}
+.bag{width:1000px;height:1500px;padding:64px 60px;font-family:any;display:flex;flex-direction:column;justify-content:space-between}
+.bag .say{font-weight:900;letter-spacing:-.02em;line-height:.74;white-space:nowrap;transform-origin:0 0}
+.bag .g{display:flex;justify-content:space-between;align-items:end;font:600 40px/1.2 any;font-stretch:90%}
+#bag-bread{background:#efe3c8;color:#17120b}#bag-cake{background:#e9a800;color:#17120b}#bag-pizza{background:#c93a16;color:#fff3dc}
+.gw{font:900 150px/.8 any;font-stretch:120%;letter-spacing:-.03em;-webkit-mask:repeating-linear-gradient(118deg,#000 0 46px,transparent 46px 52px);mask:repeating-linear-gradient(118deg,#000 0 46px,transparent 46px 52px)}
+#grist-poster{width:1200px;height:1800px;background:#e9a800;color:#17120b;font-family:any;padding:80px;display:flex;flex-direction:column;justify-content:space-between}
+#grist-poster h1{font:900 300px/1 any;font-stretch:80%;letter-spacing:-.02em}#grist-poster h1 span{display:block;width:max-content;transform-origin:0 0;height:415px}#grist-poster .gw{font-size:104px}
+#grist-poster .g{display:flex;justify-content:space-between;align-items:end;font:600 46px/1.2 any}
+#moon-board{width:2400px;height:1200px;background:#000;color:#fff;font-family:over}
+#moon-board h1{position:absolute;left:130px;bottom:120px;font:200 200px/.96 over;letter-spacing:-.045em}
+#moon-board p{position:absolute;right:130px;bottom:130px;font:700 64px/1 over}
+#moon-board i{position:absolute;border-radius:50%;background:#fff}
+</style>
+<svg width="0" height="0" style="position:absolute"><symbol id="t" viewBox="0 0 200 86"><path d="M0 26C38 2 76 8 100 50 124 8 162 2 200 26 158 22 126 38 100 86 74 38 42 22 0 26Z"/></symbol></svg>
+<div class="a tern" id="tern-poster"><h1>Twenty minutes to nowhere in particular.</h1><svg viewBox="0 0 200 86" fill="#fff"><use href="#t"/></svg><div class="foot"><p>Every hour from<br>the north pier</p><p class="w">Tern</p></div></div>
+<div class="a tern" id="tern-sign"><svg viewBox="0 0 200 86" fill="#fff"><use href="#t"/></svg><p class="w">Tern</p></div>
+<div class="a tern ticket" id="ticket-red"><div class="leg"><h2>Going<br>out</h2><div><p>North pier to island<br>Any day, any boat</p><svg viewBox="0 0 200 86" fill="currentColor"><use href="#t"/></svg></div></div><div class="leg back"><h2>Coming<br>home</h2><div><p>Island to north pier<br>Last boat 21:40</p><svg viewBox="0 0 200 86" fill="currentColor"><use href="#t"/></svg></div></div></div>
+<div class="a tern ticket" id="ticket-white"><div class="leg"><h2>Going<br>out</h2><div><p>North pier to island<br>Bicycle, any boat</p><svg viewBox="0 0 200 86" fill="currentColor"><use href="#t"/></svg></div></div><div class="leg back"><h2>Coming<br>home</h2><div><p>Island to north pier<br>Last boat 21:40</p><svg viewBox="0 0 200 86" fill="currentColor"><use href="#t"/></svg></div></div></div>
+<div class="a bag" id="bag-bread"><p class="gw">Grist</p><p class="say" data-w="880">Bread</p><div class="g"><p>Strong white flour<br>Stone ground</p><p>1.5 kg</p></div></div>
+<div class="a bag" id="bag-cake"><p class="gw">Grist</p><p class="say" data-w="880">Cake</p><div class="g"><p>Soft white flour<br>Stone ground</p><p>1.5 kg</p></div></div>
+<div class="a bag" id="bag-pizza"><p class="gw">Grist</p><p class="say" data-w="880">Pizza</p><div class="g"><p>Extra fine flour<br>Stone ground</p><p>1.5 kg</p></div></div>
+<div class="a" id="grist-poster"><h1><span>Toast</span><span>starts</span><span>here.</span></h1><div class="g"><p>Strong white flour,<br>stone ground</p><p class="gw">Grist</p></div></div>
+<div class="a" id="moon-board"><h1>There's more<br>up here.</h1><p>Moonless</p></div>
+<script>
+document.fonts.load("900 20px any").then(()=>Promise.all([document.fonts.load("800 20px mona"),document.fonts.load("200 20px over")])).then(()=>{
+  // the bag's word is as wide and as tall as the label allows
+  for(const el of document.querySelectorAll(".say")){el.style.fontSize="300px";el.style.fontStretch="62%";el.style.width="max-content";const b=el.getBoundingClientRect();const k=880/b.width;el.style.width="0";el.style.transform=`scale(${k},${k*Math.min(2.15,960/(222*k))})`;el.style.height="222px";el.style.marginTop="-10px";el.style.marginBottom=`${222*k*Math.min(2.15,960/(222*k))-222-60}px`}
+  // poster lines: each fills the width, all one height
+  for(const el of document.querySelectorAll("#grist-poster h1 span")){const c=document.createElement("canvas").getContext("2d");el.style.height="auto";const b=el.getBoundingClientRect();el.style.height="415px";el.style.transform=`translateY(10px) scale(${1040/b.width},1.72)`}
+  const m=document.getElementById("moon-board");let s=7;const r=()=>(s=(s*16807)%2147483647)/2147483647;
+  for(let i=0;i<150;i++){const e=document.createElement("i"),z=1.5+r()**7*9;e.style.cssText=`left:${r()*2400}px;top:${r()*760}px;width:${z}px;height:${z}px;opacity:${.35+r()*.65}`;m.append(e)}
+  document.title="ready"});
+</script>

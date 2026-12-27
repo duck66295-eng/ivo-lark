@@ -57,14 +57,14 @@ button, input, textarea { font: inherit; color: inherit; }
 .top nav a:hover, .top nav a[aria-current] { background-size: 100% 2px; }
 .top nav .cta { padding: 0 1.15rem; background: var(--blue); transition: background .2s, color .2s; }
 .top nav .cta:hover, .top nav .cta[aria-current] { background: var(--white); color: var(--night); }
-.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.5rem 3rem; padding: 2.5rem var(--pad) 3rem; color: var(--dim); font-size: 1rem; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.5rem 3rem; padding: 2.5rem var(--pad) 5.5rem; color: var(--dim); font-size: 1rem; }
 .foot p { max-width: 32rem; }
 .foot nav { display: flex; gap: 1.5rem; }
 .foot a:hover { color: var(--white); }
 
 /* ---------- Hero ---------- */
 
-.hero { display: flex; flex-direction: column; min-height: calc(100svh - 4.75rem); padding: 0 var(--pad) 1.5rem; }
+.hero { display: flex; flex-direction: column; min-height: calc(100svh - 4.75rem); padding: 0 var(--pad) 4.75rem; }   /* the foot is clear for Netlify's badge */
 .stage { position: relative; flex: 1 1 auto; min-height: 20rem; }
 .frame { position: absolute; left: 0; top: 0; width: 100%; height: 100%; background: var(--blue); overflow: hidden; }
 .frame:not(.ready) { visibility: hidden; }

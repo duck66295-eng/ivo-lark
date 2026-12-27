@@ -1,8 +1,8 @@
 # Ivo Lark
 
-A concept portfolio for a freelancer who designs websites, brands and advertising. Ivo isn't a real person, and the clients Tern and Grist are invented. [Plinth](https://duck66295-eng.github.io/plinth/) and [Moonless](https://duck66295-eng.github.io/moonless/) are concept sites you can open.
+A concept portfolio for a freelancer who designs websites, brands and advertising. Ivo isn't a real person, and the clients Tern and Grist are invented. [Plinth](https://plinth-shop.netlify.app/) and [Moonless](https://moonless-nights.netlify.app/) are concept sites you can open.
 
-**See it:** https://duck66295-eng.github.io/ivo-lark/
+**See it:** https://ivo-lark.netlify.app/
 
 ## The idea
 
@@ -22,7 +22,7 @@ It works by measuring each line of type at four widths, picking the line breaks 
 Plain HTML, CSS and JavaScript, with nothing to install.
 
 1. Edit the words and prices in `content.mjs`, the page layouts in `build.mjs`, or the look in `src/style.css`.
-2. Run `node build.mjs`. It writes the site into `docs/`, which is the folder GitHub Pages serves.
+2. Run `node build.mjs`. It writes the site into `docs/`, which is the folder to publish.
 3. To preview, run `python3 -m http.server --directory docs` and open http://localhost:8000.
 
 Set `SITE=https://your-address/` when building to add the link preview tags.

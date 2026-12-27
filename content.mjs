@@ -33,7 +33,7 @@ export const CASES = [
     id: "plinth", name: "Plinth", lift: 1.05, kind: "Website, branding", client: "An online shop for desk electronics",
     line: "A shop that shows every product at its real size.",
     did: ["Brand and wordmark", "Online shop", "Product photography", "Launch offer"],
-    live: "https://duck66295-eng.github.io/plinth/",
+    live: "https://plinth-shop.netlify.app/",
     story: [
       ["The problem", "Shopping for a monitor online means guessing. Every product photo fills the same square, so a 24-inch screen looks just like a 34-inch one."],
       ["The idea", "Put everything on a plinth, in one studio, at one scale. The name, the wordmark and the photographs all come from that one block."],
@@ -56,7 +56,7 @@ export const CASES = [
     id: "moonless", name: "Moonless", at: "70%", kind: "Website, advertising", client: "A campaign for darker nights",
     line: "Asking a town to switch its lights off.",
     did: ["Campaign idea", "Interactive website", "Billboards", "Calendar of dates"],
-    live: "https://duck66295-eng.github.io/moonless/",
+    live: "https://moonless-nights.netlify.app/",
     story: [
       ["The problem", "Light pollution is hard to show, because the thing you've lost is the thing you can't see."],
       ["The idea", "Let people switch the lights off themselves. Drag a row of streetlights down and the real night sky comes out above them, star by star."],
